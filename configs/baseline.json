@@ -1,0 +1,15 @@
+{
+  "_comment": "Fixed benchmark configuration. These parameters are hardcoded in run_experiment.py. This file is for human reference only.",
+  "seed": 42,
+  "model_name": "meta-llama/Llama-2-7b-hf",
+  "device": "a100",
+  "network_device": "a100_pairwise_nvlink",
+  "num_pipeline_stages": 1,
+  "tensor_parallel_size": 1,
+  "trace_file": "data/processed_traces/splitwise_conv.csv",
+  "max_tokens": 4096,
+  "chunk_size": 512,
+  "batch_size_cap": 128,
+  "block_size": 16,
+  "score_formula": "0.5 * mean_e2e_s + 0.3 * p95_e2e_s + 0.2 * mean_ttft_s"
+}
