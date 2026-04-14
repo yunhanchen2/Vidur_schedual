@@ -1,0 +1,12 @@
+{
+  "num_requests": 19366,
+  "score": 48.09022,
+  "mean_e2e_s": 54.734761,
+  "p95_e2e_s": 41.535748,
+  "p99_e2e_s": 1554.648718,
+  "mean_ttft_s": 41.310575,
+  "p95_ttft_s": 15.23363,
+  "mean_sched_delay_s": 41.077873,
+  "run_id": "baseline",
+  "elapsed_s": 17.2
+}

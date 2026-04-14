@@ -1,0 +1,20 @@
+[run_experiment] Starting run: lp_M_4000
+INFO 03-23 18:00:38 trace_replay_request_generator.py:69] Loaded trace file /Users/carina/Desktop/gpu_scheduling/traces/small_20.csv with 20 requests
+INFO 03-23 18:00:41 simulator.py:60] Starting simulation with cluster: Cluster({'id': 0, 'num_replicas': 1}) and 20 requests
+INFO 03-23 18:00:41 simulator.py:80] Simulation ended at: 30.207350948841988s
+INFO 03-23 18:00:41 simulator.py:83] Writing output
+INFO 03-23 18:00:41 simulator.py:86] Metrics written
+---
+run_id:            lp_M_4000
+score:             0.154084  ← lower is better
+mean_e2e_s:        0.159911
+p95_e2e_s:         0.234993
+p99_e2e_s:         0.249852
+mean_ttft_s:       0.018150
+p95_ttft_s:        0.027430
+mean_sched_delay_s:0.000000
+num_requests:      20
+elapsed_s:         3.1
+results saved to:  /Users/carina/Desktop/gpu_scheduling/results/lp_M_4000.json
+INFO 03-23 18:00:41 simulator.py:83] Writing output
+INFO 03-23 18:00:41 simulator.py:86] Metrics written

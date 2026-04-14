@@ -1,0 +1,2 @@
+run_id,score,mean_e2e_s,p95_e2e_s,p99_e2e_s,mean_ttft_s,p95_ttft_s,mean_sched_delay_s,num_requests,elapsed_s
+lp_slack_3,0.154084,0.159911,0.234993,0.249852,0.01815,0.02743,0.0,20,32.7
